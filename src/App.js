@@ -1,8 +1,9 @@
 import React from 'react';
+import './App.css';
 
 function App() {
   return (
-    <div style={{ textAlign: 'center', marginTop: '20%' }}>
+    <div>
       <h1>Hola Mundo</h1>
     </div>
   );
